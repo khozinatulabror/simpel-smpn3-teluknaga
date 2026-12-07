@@ -1,0 +1,220 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+:root {
+    --warna-utama: #0d47a1;
+    --warna-sekunder: #1976d2;
+    --warna-latar: #f4f7fb;
+    --warna-teks: #263238;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--warna-latar);
+    color: var(--warna-teks);
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.navbar-sekolah {
+    background-color: var(--warna-utama);
+}
+
+.hero-sekolah {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    color: #fff;
+    padding: 70px 0;
+}
+
+.kartu-layanan {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kartu-layanan:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+.gambar-layanan {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    background-color: #f4f7fb;
+}
+
+.footer-sekolah {
+    background-color: #082f6b;
+    color: #fff;
+    padding: 25px 0;
+}
+
+
+/* =========================
+   DETAIL LAYANAN SIMPEL
+========================= */
+
+.detail-header {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    box-shadow: 0 10px 30px rgba(13, 71, 161, 0.15);
+}
+
+.detail-header h1 {
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    line-height: 1.25;
+}
+
+.detail-header-description {
+    opacity: 0.9;
+    line-height: 1.8;
+}
+
+.detail-header-icon {
+    font-size: clamp(4rem, 8vw, 7rem);
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.detail-card {
+    border: 1px solid #e6edf7;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(20, 54, 100, 0.07);
+    background: #fff;
+}
+
+.detail-image-wrapper {
+    padding: 12px;
+    background: #f4f7fb;
+}
+
+.detail-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+}
+
+.detail-icon-small,
+.detail-info-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #eaf2ff;
+    color: #0d47a1;
+    font-size: 1.25rem;
+}
+
+.detail-school-note {
+    padding: 14px;
+    border-radius: 12px;
+    background: #f4f7fb;
+    color: #52647a;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.detail-section {
+    scroll-margin-top: 90px;
+}
+
+.detail-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #eaf2ff;
+    color: #0d47a1;
+    font-weight: 700;
+}
+
+.detail-section h4,
+.detail-card h4 {
+    color: #17365d;
+    font-size: 1.15rem;
+}
+
+.detail-text {
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.detail-divider {
+    border-color: #e5ebf4;
+    margin: 28px 0;
+    opacity: 1;
+}
+
+.detail-info-box {
+    padding: 20px;
+    border: 1px solid #e2eaf5;
+    border-radius: 16px;
+    background: #f8faff;
+}
+
+.detail-info-box .detail-info-icon {
+    margin-bottom: 14px;
+}
+
+.detail-info-box p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.detail-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 18px;
+    border: 1px solid #cfe2ff;
+    border-radius: 14px;
+    background: #eef5ff;
+    color: #174b8f;
+    line-height: 1.8;
+}
+
+.detail-alert > i {
+    margin-top: 4px;
+}
+
+@media (max-width: 767.98px) {
+    .detail-header {
+        padding: 24px !important;
+        border-radius: 16px !important;
+    }
+
+    .detail-header-icon {
+        display: none;
+    }
+
+    .detail-card {
+        border-radius: 16px;
+    }
+
+    .detail-card .card-body {
+        padding: 20px !important;
+    }
+
+    .detail-section h4 {
+        font-size: 1.05rem;
+    }
+
+    .detail-divider {
+        margin: 22px 0;
+    }
+}
